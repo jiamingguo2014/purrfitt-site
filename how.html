@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How PURRFITT works</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="wrap" style="padding-top:16px;padding-bottom:16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px">
+<a href="index.html" aria-label="PURRFITT home"><img src="assets/logo.png" alt="PURRFITT" style="height:60px;display:block"></a>
+<nav style="display:flex;flex-wrap:wrap;gap:8px 32px;font-size:16px"><a href="why.html">Why Weight Matters</a><a href="who.html">Who It's For</a><a href="how.html" aria-current="page">How It Works</a></nav>
+<a class="pill teal" href="subscribe.html" style="padding:12px 26px;font-size:16px">Subscribe</a>
+</header>
+<main>
+<div class="wrap" style="padding-top:40px"><p class="kick">HOW IT WORKS</p><h1 style="font-size:clamp(44px,6vw,76px);line-height:1;margin:0 0 20px;max-width:900px">Hook on, lift, done.</h1><p class="lead">PURRFITT is a hanging scale with a screen. It weighs your cat in about two seconds and keeps the history on the device, with no phone, app or Wi-Fi.</p></div><section id="how" class="wrap" style="padding-top:56px">
+<h2 style="margin-bottom:28px">Three steps.</h2>
+<div style="display:flex;flex-wrap:wrap;gap:14px">
+<div class="step"><b>1</b><h3>Prepare</h3><p>Settle your cat in a hammock, carrier, or harness.</p></div>
+<div class="step"><b>2</b><h3>Lift</h3><p>Hook on and lift. The reading locks in by itself.</p></div>
+<div class="step"><b>3</b><h3>Save</h3><p>Weight, date, and time are saved to your cat's profile. Add a photo.</p></div>
+</div>
+</section>
+
+<section class="wrap"><div style="display:flex;flex-wrap:wrap;gap:32px 48px;align-items:center"><img src="assets/setup.jpg" alt="PURRFITT with hammock, carrier and harness options" style="flex:1 1 360px;min-width:0;width:100%;border-radius:24px;background:#fff"><div style="flex:1 1 360px;min-width:0"><h2 style="margin-bottom:16px">Comfortable for the cat.</h2><p class="lead">Most cats dislike being held on a scale. A hammock or their own carrier keeps them calm, and the reading locks in by itself once they are still.</p></div></div></section><section id="features" class="wrap">
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;margin-bottom:28px">
+<h2>More than a number.</h2>
+<div class="tabs" role="tablist">
+<button type="button" role="tab" id="tabF" aria-selected="true" aria-controls="paneF">Features</button>
+<button type="button" role="tab" id="tabC" aria-selected="false" aria-controls="paneC">Compare</button>
+</div>
+</div>
+<div id="paneF" role="tabpanel" aria-labelledby="tabF">
+<div id="cards" style="display:flex;flex-wrap:wrap;gap:14px"></div>
+<div id="panel"></div>
+</div>
+<div id="paneC" role="tabpanel" aria-labelledby="tabC" hidden>
+<div style="background:#fff;border-radius:24px;padding:clamp(12px,2.5vw,32px);overflow-x:auto">
+<table>
+<thead><tr><th scope="col"><span style="position:absolute;left:-9999px">Feature</span></th><th scope="col">Bathroom scale</th><th scope="col">Phone app</th><th scope="col" class="us" style="border-radius:16px 16px 0 0;color:#176B70">PURRFITT</th></tr></thead>
+<tbody id="cmp"></tbody>
+</table>
+</div>
+<p style="margin:12px 0 0;font-size:14px;color:#5A554E">"Phone app" means a typical pet weight-log app where you type each reading in yourself.</p>
+</div>
+</section>
+
+<section id="photos" class="wrap">
+<div style="background:#EBE3D7;border-radius:28px;padding:clamp(24px,4vw,56px)">
+<div style="display:flex;flex-wrap:wrap;gap:32px 48px;align-items:center">
+<div style="flex:1 1 380px;min-width:0">
+<p style="margin:0 0 14px;font-size:13px;font-weight:600;letter-spacing:.1em;color:#176B70">HOW PHOTOS WORK</p>
+<h2 style="margin:0 0 16px">Every picture tells part of the story.</h2>
+<p style="margin:0 0 24px;color:#4A4640;max-width:520px">Take a photo after each weigh-in. PURRFITT saves it with the weight and date, so you can look back and see what changed.</p>
+<button type="button" id="phBtn" aria-expanded="false" class="pill">Show more</button>
+</div>
+<img src="assets/photos.jpg" alt="Photo timeline on the PURRFITT screen" style="flex:1 1 320px;min-width:0;width:100%;max-width:460px;border-radius:18px;background:#fff">
+</div>
+<div id="phBody" hidden>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:36px">
+<div class="pc"><div class="ph">[CAT PHOTO: top or side view]</div><h3>Body Shape</h3><p>See filling out or thinning along the waist and spine that the number alone doesn't show.</p></div>
+<div class="pc"><div class="ph">[CAT PHOTO: coat close-up]</div><h3>Hair Quality</h3><p>Compare this month's coat with last month's: dull, greasy, or matted fur stands out side by side.</p></div>
+<div class="pc"><div class="ph">[PHOTO: dated incident]</div><h3>Vomiting</h3><p>A dated photo tells your vet how often it happens and what it looked like.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="faq" style="max-width:860px;margin:0 auto;padding-left:24px;padding-right:24px">
+<h2 style="margin-bottom:20px">Questions</h2>
+<details><summary><span>Does PURRFITT need Wi-Fi or a phone?</span><span aria-hidden="true" style="color:#176B70">+</span></summary><p>No. Weighing, photos, and trends all happen on the device. There is no app to install.</p></details>
+<details><summary><span>How many cats can I add?</span><span aria-hidden="true" style="color:#176B70">+</span></summary><p>Up to five profiles, plus Guest Mode for one-off measurements.</p></details>
+<details><summary><span>Can I use my own carrier or harness?</span><span aria-hidden="true" style="color:#176B70">+</span></summary><p>Yes. Save its weight once with TARE and PURRFITT subtracts it from future readings.</p></details>
+<details><summary><span>When can I get one?</span><span aria-hidden="true" style="color:#176B70">+</span></summary><p>PURRFITT will launch on Kickstarter [LAUNCH DATE]. Join the waitlist and we'll email you the date and early-bird pricing first.</p></details>
+<details><summary><span>Is PURRFITT a medical device?</span><span aria-hidden="true" style="color:#176B70">+</span></summary><p>No. It is a home wellness tracker that helps you keep a record to share with your veterinarian.</p></details>
+</section>
+
+</main>
+<footer class="dk" style="background:#1C1B1A;color:#F5EFE6;margin-top:96px;padding:80px 0 40px">
+<div class="wrap">
+<div style="text-align:center">
+<h2 style="font-size:clamp(38px,5vw,68px);margin:0 0 12px">Be first in line on Kickstarter.</h2>
+<p style="margin:0 auto 28px;max-width:520px;color:#D5CEC3">Subscribers get the launch date and early-bird pricing before anyone else.</p>
+<form action="subscribe.html" method="get" style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center">
+<label for="wl" style="position:absolute;left:-9999px">Email address</label>
+<input id="wl" name="email" type="email" placeholder="Email address" style="flex:0 1 340px;min-width:0;font:inherit;padding:16px 22px;border-radius:999px;border:1px solid #F5EFE6;background:#F5EFE6;color:#2B2926">
+<button class="pill teal" type="submit" style="background:#2A9BA1;padding:16px 30px">Join the Waitlist</button>
+</form>
+</div>
+<div style="margin-top:72px;padding-top:24px;border-top:1px solid rgba(245,239,230,.2);display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;font-size:15px">
+<span style="font-weight:600;letter-spacing:.12em">PURRFITT</span>
+<nav style="display:flex;flex-wrap:wrap;gap:8px 28px"><a href="why.html">Why Weight Matters</a><a href="who.html">Who It's For</a><a href="how.html">How It Works</a><a href="how.html#faq">FAQ</a><a href="subscribe.html">Subscribe</a></nav>
+</div>
+<p style="margin:20px 0 0;font-size:13px;line-height:1.6;color:#BDB6AB;max-width:1000px">PURRFITT is a home wellness tracker, not a veterinary medical device. It does not diagnose, treat, or prevent any condition. If you have concerns about your cat's health, talk to your veterinarian. Product images are renderings of a product in development; the final product may differ. Cat stories on this site are illustrative examples, not real customers.</p>
+</div>
+</footer>
+<script>
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var data=[
+{id:'trend',title:'Weight Trend',img:'trend.jpg',alt:'Weight trend chart on the PURRFITT screen',kicker:'WEIGHT TREND',head:'See the trend, not just today.',points:['Switch between 1 month, 3 months, and 1 year','Latest weight, change, and range at a glance','The chart rescales itself to fit your cat']},
+{id:'photos',title:'Photo Timeline',img:'photos.jpg',alt:'Photo timeline on the PURRFITT screen',kicker:'PHOTO TIMELINE',head:'Every picture tells part of the story.',points:['Each photo is saved with its weight and date','Look back at body shape, coat, eyes and nose over weeks or months','Scroll through the timeline with your vet at the next visit']},
+{id:'cats',title:'Multi-Cat',img:'cats.jpg',alt:'Five cat profiles on the PURRFITT home screen',kicker:'MULTI-CAT PROFILES',head:'A profile for every cat.',points:['Up to five cats, each with their own history','Switch profiles with one tap','Guest Mode for one-off weigh-ins']},
+{id:'tare',title:'Any Carrier',img:'hammock.jpg',alt:'A cat in a weighing hammock with PURRFITT attached',kicker:'FLEXIBLE SETUP',head:'Comfortable for cats. Simple for you.',points:['Works with a hammock, your own carrier, or a harness','Save the carrier weight once with TARE and reuse it','Detects a stable reading in about two seconds']},
+{id:'device',title:'All On Device',img:'saved.jpg',alt:'PURRFITT screen showing a saved weight',kicker:'STANDALONE',head:'No phone. No app. No Wi-Fi.',points:['Weigh, save, and review trends on the built-in screen','Records stay on your device','USB-C rechargeable']}
+];
+var open=null,cards=document.getElementById('cards'),panel=document.getElementById('panel');
+function draw(){
+ cards.innerHTML=data.map(function(d){var o=open===d.id;return '<button class="card" type="button" data-id="'+d.id+'" aria-expanded="'+o+'"><img src="assets/'+d.img+'" alt=""><span class="row"><span class="t">'+esc(d.title)+'</span><span class="s" aria-hidden="true">'+(o?'−':'+')+'</span></span></button>'}).join('');
+ var a=data.filter(function(d){return d.id===open})[0];
+ panel.innerHTML=a?'<div style="margin-top:14px;background:#fff;border-radius:24px;padding:clamp(20px,3vw,40px);display:flex;flex-wrap:wrap;gap:32px;align-items:center"><img src="assets/'+a.img+'" alt="'+esc(a.alt)+'" style="flex:0 1 300px;min-width:0;width:100%;max-width:300px;aspect-ratio:1/1;object-fit:contain;border-radius:16px"><div style="flex:1 1 360px;min-width:0"><p style="margin:0 0 10px;font-size:13px;font-weight:600;letter-spacing:.1em;color:#176B70">'+esc(a.kicker)+'</p><h3 style="font-size:clamp(30px,3.4vw,44px);line-height:1.06;margin:0 0 18px">'+esc(a.head)+'</h3><ul style="list-style:none;margin:0;padding:0">'+a.points.map(function(p){return '<li style="padding:12px 0;border-top:1px solid #E6DFD3;color:#3B3835">'+esc(p)+'</li>'}).join('')+'</ul></div></div>':'';
+}
+cards.addEventListener('click',function(e){var b=e.target.closest('[data-id]');if(!b)return;open=open===b.dataset.id?null:b.dataset.id;draw()});
+draw();
+
+var Y='<span class="y">Yes</span>',N='<span class="n">No</span>',M='<span class="m">Manual</span>';
+var rows=[['Weighs your cat',Y,N,Y],['Weight history and trends',N,M,Y],['Photo timeline linked to each weight',N,M,Y],['Separate profiles for up to 5 cats',N,Y,Y],['Easy to show your vet',N,Y,Y],['Works without Wi-Fi or a phone',Y,N,Y]];
+document.getElementById('cmp').innerHTML=rows.map(function(r,i){return '<tr><th scope="row" style="font-weight:500">'+r[0]+'</th><td>'+r[1]+'</td><td>'+r[2]+'</td><td class="us"'+(i===rows.length-1?' style="border-radius:0 0 16px 16px"':'')+'>'+r[3]+'</td></tr>'}).join('');
+var tF=document.getElementById('tabF'),tC=document.getElementById('tabC'),pF=document.getElementById('paneF'),pC=document.getElementById('paneC');
+function tab(c){tF.setAttribute('aria-selected',String(!c));tC.setAttribute('aria-selected',String(c));pF.hidden=c;pC.hidden=!c}
+tF.addEventListener('click',function(){tab(false)});tC.addEventListener('click',function(){tab(true)});
+if(location.hash==='#compare')tab(true);
+function tog(b,y,l){b.addEventListener('click',function(){y.hidden=!y.hidden;b.textContent=y.hidden?l:'Show less';b.setAttribute('aria-expanded',String(!y.hidden))})}
+tog(document.getElementById('phBtn'),document.getElementById('phBody'),'Show more');
+</script>
+</body>
+</html>
